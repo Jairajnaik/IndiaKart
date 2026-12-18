@@ -1,0 +1,44 @@
+,count
+customers duplicate rows,0
+customers duplicate keys,0
+customers.registration_date invalid,0
+customers.last_login_date invalid,0
+inventory duplicate rows,0
+inventory duplicate keys,0
+inventory.last_restocked_date invalid,0
+orders duplicate rows,0
+orders duplicate keys,0
+orders.order_date invalid,0
+orders.delivered_date invalid,0
+order_items duplicate rows,0
+order_items duplicate keys,0
+payments duplicate rows,0
+payments duplicate keys,0
+payments.payment_date invalid,0
+payments.refund_date invalid,0
+products duplicate rows,0
+products duplicate keys,0
+products.launch_date invalid,0
+returns duplicate rows,0
+returns duplicate keys,0
+returns.return_date invalid,0
+returns.refund_date invalid,0
+suppliers duplicate rows,0
+suppliers duplicate keys,0
+suppliers.created_date invalid,0
+inventory unmatched product_id,0
+orders unmatched customer_id,0
+order_items unmatched order_id,0
+order_items unmatched product_id,0
+payments unmatched customer_id,0
+payments unmatched order_id,0
+products unmatched supplier_id,0
+returns unmatched customer_id,0
+returns unmatched order_id,0
+above 5 lakh,312
+delivery on or before order,0
+zero lifetime orders,457
+before registration,10255
+out of stock,2
+orders without items,10071
+line totals differ by >1 INR,462

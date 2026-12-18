@@ -1,0 +1,6 @@
+# Data quality review
+The eight tables contain 222,200 rows. No duplicate keys, unmatched foreign keys or invalid dates were detected. All 17,501 missing delivery dates correspond to orders outside Delivered. Payment refund dates are entirely blank, so use the returns register for refund timing and verify it separately. No populated delivery date precedes or equals its order date.
+
+The 312 orders above INR 500,000 remain in GMV pending review. Flags.csv identifies them. The 457 customers reporting zero lifetime orders remain in the customer base. Payments show 48,252 successes and 1,748 failures (3.496%). Two products are out of stock.
+
+10,071 orders have no items and 462 linked orders differ from line totals by more than INR 1. Report order revenue separately from category mix. Exclude 10,255 pre-registration orders only from cohort counts. Returns include 1,067 cancelled and 673 shipped orders. A request alone cannot establish a completed return or a defective SKU. See Profile.csv for every column and Checks.csv for individual tests.
